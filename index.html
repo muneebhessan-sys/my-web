@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#10243b" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+    <meta name="description" content="Private, offline-first billing for ASHFAQ MUGHAL & SONS." />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="ams_company_logo.png" type="image/png" />
+    <link rel="apple-touch-icon" href="ams_company_logo.png" />
+
+    <title>ASHFAQ MUGHAL & SONS</title>
+    <link rel="stylesheet" href="styles.css?v=42" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="ASHFAQ MUGHAL & SONS home">
+          <img class="brand-mark" src="ams_company_logo.png" alt="ASHFAQ MUGHAL &amp; SONS crest" />
+          <span class="brand-copy"><strong>ASHFAQ MUGHAL <span class="brand-amp">&amp;</span> <span class="brand-sons"><span>SON</span><sup>'</sup><span>S</span></span></strong><small>GUJRANWALA · PAKISTAN</small></span>
+        </a>
+        <div class="top-actions">
+          <button class="icon-button install-button" id="installApp" aria-label="Install app" title="Install app" hidden>＋</button>
+          <button class="icon-button theme-toggle" id="themeToggle" aria-label="Switch theme" title="Switch theme"><span id="themeIcon">☼</span></button>
+          <button class="icon-button language-toggle" id="languageToggle" aria-label="Switch language">EN / اردو</button>
+          <button class="icon-button" id="backupShortcut" aria-label="Backup data" title="Backup data"><span class="icon">↥</span></button>
+          <button class="owner-account-button" id="ownerAccount" type="button" aria-label="Sign in to owner account" title="Owner sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M5 20a7 7 0 0 1 14 0"></path></svg><span class="owner-account-label">Owner login</span></button>
+        </div>
+      </header>
+
+      <main id="mainContent" class="main-content" tabindex="-1"></main>
+
+      <footer class="developer-credit">
+        <span>Designed &amp; Developed by</span>
+        <strong>MUNEEB HASSAN</strong>
+        <small>Full Stack Website &amp; App Developer</small>
+      </footer>
+      <nav class="bottom-nav" aria-label="Primary navigation" id="bottomNav"></nav>
+    </div>
+
+    <div id="dialogRoot"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js?v=42" defer></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "ams-works",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=26.10.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.cjs",
+    "db:migrate": "node --env-file-if-exists=.env server/migrate.cjs",
+    "owner:provision": "node --env-file-if-exists=.env server/provision-owner.cjs",
+    "test": "node --test"
+  }
+}

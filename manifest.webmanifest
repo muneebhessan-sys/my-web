@@ -1,0 +1,13 @@
+{
+  "name": "AMS Works — ASHFAQ MUGHAL & SONS",
+  "short_name": "AMS Works",
+  "description": "Private offline-first company billing and Khata app",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f2",
+  "theme_color": "#10243b",
+  "icons": [
+    { "src": "ams_company_logo.png", "sizes": "1254x1254", "type": "image/png", "purpose": "any" },
+    { "src": "ams_company_logo.png", "sizes": "1254x1254", "type": "image/png", "purpose": "maskable" }
+  ]
+}
